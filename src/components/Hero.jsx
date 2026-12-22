@@ -61,7 +61,7 @@ export default function Hero() {
             <motion.div variants={item}>
               <span className="hero-eyebrow inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-blue-500/15 bg-blue-500/[0.06] px-3.5 py-1.5 text-xs font-medium tracking-wide text-blue-600 dark:border-blue-400/20 dark:bg-blue-500/10 dark:text-blue-300 sm:px-4 sm:text-[0.8125rem]">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500 dark:bg-blue-400" />
-                Python &amp; Backend · Open to hire
+                Python &amp; Backend · Open to work
               </span>
             </motion.div>
 

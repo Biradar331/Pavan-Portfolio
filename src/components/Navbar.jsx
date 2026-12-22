@@ -52,7 +52,7 @@ export default function Navbar({ theme, toggleTheme }) {
           })}
         </ul>
 
-        <div className="hidden shrink-0 items-center gap-2 sm:flex">
+        <div className="hidden shrink-0 items-center gap-2 md:flex">
           <button type="button" onClick={toggleTheme} aria-label="Toggle theme" className="navbar-icon-btn">
             {theme === 'dark' ? <FiSun size={18} /> : <FiMoon size={18} />}
           </button>

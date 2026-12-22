@@ -8,6 +8,12 @@ const logoConfig = {
     sublabel: 'iON',
     className: 'cert-logo-tcs',
   },
+  hsbc: {
+    type: 'text',
+    label: 'HSBC',
+    sublabel: 'MERN',
+    className: 'cert-logo-hsbc',
+  },
   aws: {
     type: 'icon',
     Icon: FaAws,

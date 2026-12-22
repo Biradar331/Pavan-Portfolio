@@ -79,8 +79,10 @@ body {
 }
 
 /* Floating resume — mobile */
-.floating-resume-cta {
-  @apply fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-40 inline-flex max-w-[calc(100vw-2rem)] items-center gap-2 rounded-full bg-blue-600 px-4 py-3 text-sm font-semibold text-white shadow-[0_8px_30px_rgba(59,130,246,0.45)] transition hover:bg-blue-500 active:scale-95;
+@layer components {
+  .floating-resume-cta {
+    @apply fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-40 inline-flex max-w-[calc(100vw-2rem)] items-center gap-2 rounded-full bg-blue-600 px-4 py-3 text-sm font-semibold text-white shadow-[0_8px_30px_rgba(59,130,246,0.45)] transition hover:bg-blue-500 active:scale-95;
+  }
 }
 
 /* Section system */
@@ -380,6 +382,10 @@ html.dark body {
 
 .cert-logo-tcs {
   @apply border-[#1e3a5f]/20 bg-gradient-to-br from-[#1e3a5f] to-[#2d5a87] text-white;
+}
+
+.cert-logo-hsbc {
+  @apply border-[#db0011]/25 bg-gradient-to-br from-[#b8000e] to-[#db0011] text-white;
 }
 
 .cert-logo-aws {

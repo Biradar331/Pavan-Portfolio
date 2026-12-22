@@ -8,6 +8,7 @@ import {
   aboutSummary,
   bio,
   careerObjective,
+  personal,
 } from '../data/portfolioData';
 
 const ease = [0.22, 1, 0.36, 1];
@@ -107,10 +108,10 @@ export default function About() {
               Open to roles
             </p>
             <p className="mt-2 text-sm font-medium leading-relaxed text-slate-700 dark:text-slate-300">
-              Software Engineer · Frontend Developer · Full Stack Developer · GET / Analyst
+              {personal.rolesOpenTo}
             </p>
             <p className="mt-3 text-xs text-slate-500">
-              Internship + full-time · Bengaluru · Relocation OK · On-site / hybrid / remote
+              Full-time · Bengaluru · Relocation OK · On-site / hybrid / remote
             </p>
           </div>
         </motion.div>

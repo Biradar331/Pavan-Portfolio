@@ -10,7 +10,7 @@ export default function Experience() {
       <SectionHeader
         label="Experience"
         title="Internship timeline"
-        description="Hands-on industry exposure in cloud and full-stack development — with measurable outcomes for recruiter review."
+        description="Hands-on industry experience in Python backend integrations, REST APIs, and full-stack Django development."
       />
 
       <motion.div

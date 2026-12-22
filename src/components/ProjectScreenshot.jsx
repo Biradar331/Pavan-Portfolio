@@ -6,8 +6,11 @@ const placeholders = {
   'gesture-vehicle': { icon: '⚡', label: 'IoT · Research', gradient: 'from-teal-600/20 via-blue-600/15 to-slate-600/15' },
 };
 
+const AVAILABLE_COVERS = new Set(['meal-buddy']);
+
 function ProjectScreenshot({ project, featured = false }) {
-  const [hasImage, setHasImage] = useState(true);
+  const canShowImage = AVAILABLE_COVERS.has(project.imageFolder);
+  const [hasImage, setHasImage] = useState(canShowImage);
   const src = `/images/projects/${project.imageFolder}/cover.jpg`;
   const placeholder = placeholders[project.id] || placeholders.hmer;
 
@@ -32,15 +35,12 @@ function ProjectScreenshot({ project, featured = false }) {
         </>
       ) : (
         <div
-          className={`flex h-full min-h-[200px] flex-col items-center justify-center bg-gradient-to-br ${placeholder.gradient} p-8`}
+          className={`flex h-full min-h-[200px] flex-col items-center justify-center bg-gradient-to-br ${placeholder.gradient} p-8 text-center`}
         >
           <span className="text-5xl opacity-75" aria-hidden>
             {placeholder.icon}
           </span>
           <p className="mt-3 text-sm font-semibold text-slate-600 dark:text-slate-400">{placeholder.label}</p>
-          <p className="mt-2 max-w-[200px] text-center text-xs text-slate-500">
-            Add screenshot: public/images/projects/{project.imageFolder}/cover.jpg
-          </p>
         </div>
       )}
     </div>

@@ -41,6 +41,12 @@ function ProjectCard({ project, featured = false, index = 0 }) {
             {project.title}
           </h3>
 
+          {project.period && (
+            <time className="mt-1.5 text-xs font-medium text-slate-500 dark:text-slate-500">
+              {project.period}
+            </time>
+          )}
+
           {project.note && (
             <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-600 dark:text-teal-400">
               <FiZap size={12} />

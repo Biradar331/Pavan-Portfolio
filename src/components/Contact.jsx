@@ -11,7 +11,7 @@ export default function Contact() {
       <SectionHeader
         label="Contact"
         title="Let's connect"
-        description="Open to internship and full-time Software Engineer opportunities. Based in Bengaluru — flexible on relocation and work mode."
+        description="Open to entry-level full-time Software Engineer opportunities. Based in Bengaluru — flexible on relocation and work mode."
       />
 
       <motion.div
@@ -22,9 +22,9 @@ export default function Contact() {
         className="contact-card mx-auto mt-10 max-w-2xl"
       >
         <p className="text-center text-sm text-slate-600 dark:text-slate-400">
-          Graduating <strong className="text-slate-900 dark:text-white">June 2026</strong> ·
-          Available for <strong className="text-slate-900 dark:text-white">campus & off-campus</strong>{' '}
-          drives
+          B.E. Graduate <strong className="text-slate-900 dark:text-white">(2026)</strong> ·
+          Available immediately for <strong className="text-slate-900 dark:text-white">full-time</strong>{' '}
+          roles
         </p>
 
         <a href={`mailto:${personal.email}`} className="contact-email mt-6">

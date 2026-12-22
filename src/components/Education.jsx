@@ -23,7 +23,7 @@ export default function Education() {
           <div className="text-right">
             <p className="text-sm font-semibold text-slate-700 dark:text-slate-300">{degree.duration}</p>
             <p className="mt-1 text-lg font-bold text-teal-600 dark:text-teal-400">CGPA: {degree.cgpa}</p>
-            <p className="text-xs text-slate-500">Graduation: {degree.graduation}</p>
+            <p className="text-xs text-slate-500">Graduated: {degree.graduation}</p>
           </div>
         </div>
         <div className="mt-6">

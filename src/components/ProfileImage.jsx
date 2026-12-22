@@ -80,12 +80,12 @@ export default function ProfileImage({ className = '' }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.45, duration: 0.5 }}
       >
-        <span className="inline-flex items-center gap-2.5 rounded-full border border-slate-200/80 bg-white/90 px-4 py-2 text-xs font-medium tracking-wide text-slate-700 shadow-[0_8px_30px_rgba(0,0,0,0.08)] backdrop-blur-md dark:border-slate-600/80 dark:bg-slate-900/90 dark:text-slate-200">
-          <span className="relative flex h-2 w-2">
+        <span className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full border border-slate-200/80 bg-white/90 px-4 py-2 text-xs font-medium tracking-wide text-slate-700 shadow-[0_8px_30px_rgba(0,0,0,0.08)] backdrop-blur-md dark:border-slate-600/80 dark:bg-slate-900/90 dark:text-slate-200">
+          <span className="relative flex h-2 w-2 shrink-0">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400/70 opacity-60" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
           </span>
-          Available · June 2026
+          Available · Full-time
         </span>
       </motion.div>
     </motion.div>

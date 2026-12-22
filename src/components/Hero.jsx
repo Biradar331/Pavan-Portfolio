@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { FiArrowRight, FiDownload, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
 import { SiLeetcode } from 'react-icons/si';
-import { applyingFor, education, personal, profiles } from '../data/portfolioData';
+import { applyingFor, education, internships, personal, profiles } from '../data/portfolioData';
 import ProfileImage from './ProfileImage';
 
 const ease = [0.22, 1, 0.36, 1];
@@ -21,8 +21,8 @@ const item = {
 
 const recruiterHighlights = [
   { label: 'CGPA', value: education.degree.cgpa },
-  { label: 'Graduation', value: 'June 2026' },
-  { label: 'LeetCode', value: '50+ problems' },
+  { label: 'Graduated', value: '2026' },
+  { label: 'Internships', value: `${internships.length} completed` },
   { label: 'Location', value: 'Bengaluru' },
 ];
 
@@ -59,9 +59,9 @@ export default function Hero() {
             animate="show"
           >
             <motion.div variants={item}>
-              <span className="hero-eyebrow inline-flex items-center gap-2 rounded-full border border-blue-500/15 bg-blue-500/[0.06] px-4 py-1.5 text-[0.8125rem] font-medium tracking-wide text-blue-600 dark:border-blue-400/20 dark:bg-blue-500/10 dark:text-blue-300">
-                <span className="h-1.5 w-1.5 rounded-full bg-blue-500 dark:bg-blue-400" />
-                Software Engineer · Open to hire
+              <span className="hero-eyebrow inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-blue-500/15 bg-blue-500/[0.06] px-3.5 py-1.5 text-xs font-medium tracking-wide text-blue-600 dark:border-blue-400/20 dark:bg-blue-500/10 dark:text-blue-300 sm:px-4 sm:text-[0.8125rem]">
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500 dark:bg-blue-400" />
+                Python &amp; Backend · Open to hire
               </span>
             </motion.div>
 
@@ -80,7 +80,7 @@ export default function Hero() {
               {personal.title}
             </motion.p>
 
-            <motion.div variants={item} className="mt-5 flex flex-wrap gap-2">
+            <motion.div variants={item} className="mt-5 flex flex-wrap justify-center gap-2 lg:justify-start">
               {techPills.map((tech) => (
                 <span key={tech} className="hero-tech-pill">
                   {tech}
@@ -92,8 +92,8 @@ export default function Hero() {
               variants={item}
               className="mx-auto mt-6 max-w-lg text-base leading-[1.75] text-slate-600 dark:text-slate-400 sm:text-[1.0625rem] lg:mx-0"
             >
-              Final-year <span className="font-medium text-slate-800 dark:text-slate-200">ETE</span> student
-              at BIT Bengaluru building web apps, cloud systems, and ML projects.{' '}
+              Recent <span className="font-medium text-slate-800 dark:text-slate-200">ETE</span> graduate
+              (2026) from BIT Bengaluru focused on Python backend development, Django, REST API integrations, and SQL.{' '}
               <span className="text-slate-500 dark:text-slate-500">{applyingFor}</span>
             </motion.p>
 

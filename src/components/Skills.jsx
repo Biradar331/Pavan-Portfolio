@@ -4,7 +4,7 @@ import SectionHeader from './SectionHeader';
 import SkillCategoryCard from './SkillCategoryCard';
 import { skillCategories, softSkills } from '../data/portfolioData';
 
-const coreStack = ['Python', 'React.js', 'AWS', 'MySQL'];
+const coreStack = ['Python', 'Django', 'REST APIs', 'MySQL', 'Docker'];
 
 export default function Skills() {
   return (
@@ -12,7 +12,7 @@ export default function Skills() {
       <SectionHeader
         label="Skills"
         title="Technical stack"
-        description="Categorized by domain for quick scanning — aligned with software engineering, cloud, and AI-assisted development roles."
+        description="Resume-aligned stack across Python backend development, API integrations, DevOps tools, databases, and AI-assisted workflows."
       />
 
       <motion.div

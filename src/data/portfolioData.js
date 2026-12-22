@@ -1,45 +1,45 @@
 export const personal = {
   name: "Pavan Biradar",
-  title: "Software Engineer",
-  subtitle: "Python · React · AWS",
+  title: "Entry-Level Software Engineer",
+  subtitle: "Python · Django · REST APIs · SQL",
   email: "biradarpavan843@gmail.com",
   location: "Bengaluru, India",
   relocation: "Open to relocation",
   workModes: "On-site · Hybrid · Remote",
   rolesOpenTo:
-    "Software Engineer · Frontend Developer · Full Stack Developer · GET / Analyst",
+    "Entry-Level Software Engineer · Python Developer · Backend Developer · Full Stack Developer",
   resumePath: "/resume/Resume.pdf",
   photoPath: "/images/profile.jpg",
 };
 
 /** Concise, recruiter-scannable about content */
 export const aboutSummary =
-  "Final-year Software Engineer (ETE, BIT Bengaluru) building web, cloud, and ML systems with Python, React, and AWS.";
+  "Recent ETE graduate (2026, BIT Bengaluru) focused on Python backend development, Django, REST API integrations, and SQL-backed applications.";
 
 export const bio = [
-  `I'm Pavan Biradar, a final-year B.E. student in Electronics and Telecommunication Engineering at Bangalore Institute of Technology, graduating in June 2026. I focus on software engineering—designing and shipping applications across full-stack web development, cloud infrastructure, and applied machine learning.`,
-  `Technically, I work with Python, JavaScript, React.js, Django, MySQL, and AWS. I've completed internships in Python Full Stack (Kodnest) and Cloud Computing (Corizo EdTech), and built projects including a deployed Django food-ordering platform (Meal Buddy), a CNN-based handwritten math-to-LaTeX system (HMER), and IoT systems research presented at an international conference.`,
-  `I strengthen fundamentals through 50+ LeetCode problems (DSA & SQL), active GitHub contributions, and continuous learning in modern web and AI-assisted development. I'm seeking full-time Software Engineer and related roles—open to relocation and flexible work modes.`,
+  `I'm Pavan Biradar, a recent B.E. graduate in Electronics and Telecommunication Engineering from Bangalore Institute of Technology (2026). My work centers on Python development, Django, REST API integrations, and SQL.`,
+  `At EnsoMate Technologies, I contributed to Python API client integrations, asset mapping and normalization for HBOM inventory, Hugging Face repository integration for AI-BOM, certificate discovery components, and debugging Docker, Linux, and TLS issues. At KodNest Technologies, I built and shipped MealBuddy end to end using Django, MySQL, and REST-style views alongside AI-assisted tools (GitHub Copilot, Cursor).`,
+  `Beyond internships, I maintain public GitHub repositories including Meal Buddy and a CNN/RNN Handwritten Mathematical Expression Recognition (HMER) system, and I'm seeking entry-level Software Engineer or Python Backend roles.`,
 ];
 
-export const careerObjective = `To join an engineering team as an entry-level Software Engineer where I can deliver reliable, maintainable software, contribute to product features from design to deployment, and grow in full-stack and cloud-native development.`;
+export const careerObjective = `To join an engineering team as an entry-level Software Engineer or Python Backend Developer where I can build reliable backend integrations and web services, debug production issues effectively, and keep growing through collaborative code reviews.`;
 
 export const aboutHighlights = [
-  { label: "Core stack", value: "Python · React · AWS · MySQL" },
+  { label: "Core stack", value: "Python · Django · REST APIs · MySQL" },
   { label: "Experience", value: "2 internships · 3 projects" },
-  { label: "Problem solving", value: "50+ LeetCode (DSA & SQL)" },
-  { label: "Availability", value: "June 2026 · Internship & full-time" },
+  { label: "Education", value: "B.E. ETE · 2026 · 7.8 / 10" },
+  { label: "Availability", value: "Immediate · Full-time" },
 ];
 
 export const aboutFocusAreas = [
-  "Full-stack web applications",
-  "Cloud & AWS services",
-  "ML / computer vision pipelines",
-  "Clean code & system design basics",
+  "Python & Django backend development",
+  "REST API integrations & authentication",
+  "Docker, Linux & TLS troubleshooting",
+  "SBOM, HBOM & AI-BOM workflows",
 ];
 
 export const applyingFor =
-  "Internship + Full-time · Campus & off-campus 2025–26 · Joining June 2026";
+  "Full-time · Entry-Level Software Engineer · Immediate availability";
 
 export const softSkills = [
   "Communication",
@@ -55,80 +55,79 @@ export const softSkills = [
 export const skillCategories = [
   {
     id: "languages",
-    title: "Programming Languages",
+    title: "Languages & Libraries",
     icon: "code",
     accent: "blue",
-    skills: ["Python", "JavaScript", "SQL", "HTML / CSS"],
-  },
-  {
-    id: "frontend",
-    title: "Frontend",
-    icon: "layout",
-    accent: "violet",
-    skills: ["React.js", "Bootstrap", "Responsive UI", "Tailwind CSS"],
+    skills: ["Python", "SQL", "JavaScript", "HTML5", "CSS3", "Pandas", "NumPy"],
   },
   {
     id: "backend",
-    title: "Backend",
+    title: "Backend & Frameworks",
     icon: "server",
     accent: "indigo",
-    skills: ["Django", "Node.js", "Express", "REST APIs"],
-  },
-  {
-    id: "cloud",
-    title: "Cloud",
-    icon: "cloud",
-    accent: "sky",
-    skills: [
-      "AWS EC2",
-      "AWS S3",
-      "AWS IAM",
-      "Amazon Lex",
-      "Gunicorn",
-      "Render",
-    ],
+    skills: ["Django", "REST APIs", "API Authentication", "React.js"],
   },
   {
     id: "databases",
     title: "Databases",
     icon: "database",
     accent: "teal",
-    skills: ["MySQL", "SQLite", "SQL Queries", "DBMS"],
+    skills: ["MySQL", "Oracle Database (basic)"],
+  },
+  {
+    id: "dev-tools",
+    title: "Tools & DevOps",
+    icon: "tool",
+    accent: "slate",
+    skills: ["Git", "GitHub", "Docker", "Linux", "Postman"],
+  },
+  {
+    id: "cloud",
+    title: "Cloud & Deployment",
+    icon: "cloud",
+    accent: "sky",
+    skills: ["AWS EC2", "AWS S3", "AWS IAM", "Amazon Lex", "Render"],
+  },
+  {
+    id: "concepts",
+    title: "Core Concepts",
+    icon: "layout",
+    accent: "violet",
+    skills: [
+      "OOP",
+      "HTTP / HTTPS",
+      "TLS/SSL Verification",
+      "SBOM",
+      "HBOM",
+      "AI-BOM",
+    ],
   },
   {
     id: "ai-tools",
-    title: "AI Tools",
+    title: "AI / ML & GenAI",
     icon: "ai",
     accent: "purple",
     variant: "detailed",
     skills: [
-      { name: "OpenAI", description: "ChatGPT & API-assisted development" },
-      { name: "GitHub Copilot", description: "AI pair programming" },
-      { name: "Cursor", description: "AI-powered IDE workflow" },
-      { name: "Hugging Face", description: "ML models & experimentation" },
-      { name: "Prompt Engineering", description: "Structured AI prompts" },
-      { name: "Generative AI", description: "Fundamentals & workflows" },
+      { name: "OpenAI API", description: "API-assisted workflows & integration" },
+      { name: "Hugging Face", description: "Repository integration & model artifacts" },
+      { name: "Prompt Engineering", description: "Structured prompts for AI workflows" },
+      { name: "Generative AI", description: "Fundamentals & practical usage" },
+      { name: "GitHub Copilot", description: "AI-assisted debugging & code review" },
+      { name: "Cursor", description: "AI-powered development workflow" },
     ],
-  },
-  {
-    id: "dev-tools",
-    title: "Developer Tools",
-    icon: "tool",
-    accent: "slate",
-    skills: ["Git & GitHub", "VS Code", "Framer Motion", "Vite", "Postman"],
   },
 ];
 
 /** @deprecated Use skillCategories — kept for backward compatibility if needed */
 export const programmingLanguages = skillCategories[0].skills;
 export const frameworks = {
-  frontend: skillCategories[1].skills,
-  backend: skillCategories[2].skills,
-  cloud: skillCategories[3].skills,
-  aiMl: ["CNN", "Machine Learning", "OpenCV", "Data Structures & Algorithms"],
+  backend: skillCategories[1].skills,
+  cloud: skillCategories[4].skills,
+  concepts: skillCategories[5].skills,
 };
-export const tools = skillCategories[6].skills;
-export const aiTools = skillCategories[5].skills;
+export const tools = skillCategories[3].skills;
+export const aiTools = skillCategories[6].skills;
 
 export const education = {
   degree: {
@@ -136,7 +135,7 @@ export const education = {
     branch: "Electronics and Telecommunication Engineering (ETE)",
     college: "Bangalore Institute of Technology, Bengaluru",
     duration: "2022 – 2026",
-    cgpa: "7.8",
+    cgpa: "7.8 / 10",
     graduation: "June 2026",
     coursework: [
       "Object-Oriented Programming (OOP)",
@@ -165,41 +164,58 @@ export const education = {
 
 export const internships = [
   {
-    id: "kodnest",
-    company: "Kodnest",
-    role: "Python Full Stack Intern",
+    id: "ensomate",
+    company: "EnsoMate Technologies Pvt. Ltd.",
+    role: "Software Engineer Intern",
     type: "Internship",
-    focus: "Full-Stack Development",
-    location: "Online (Remote)",
-    duration: "Feb 2026 – May 2026",
-    period: "9 Feb 2026 – 9 May 2026",
+    focus: "Backend & API Integrations",
+    location: "Bengaluru, India",
+    duration: "Sep 2026 – Dec 2026",
+    period: "Sep 2026 – Dec 2026",
     description:
-      "Completed Python Full Stack online internship with project-based learning, strengthening end-to-end web development and delivery skills.",
+      "Worked on backend integrations for HBOM and AI-BOM workflows, certificate discovery components, and debugging TLS and Docker deployment issues.",
     highlights: [
-      "Python full-stack development training",
-      "Hands-on project-based learning",
-      "Industry-oriented internship completion",
+      "Contributed to the Zoho ManageEngine AssetExplorer integration with EnsoMate's HBOM inventory by developing Python API client components, normalizing data, mapping assets, and supporting backend ingestion and testing",
+      "Worked on Hugging Face repository integration for AI-BOM support, including token-based access and selective model artifact downloads, and contributed to backend components for GlobalSign Atlas CLM certificate discovery",
+      "Investigated TLS certificate verification issues and troubleshot Docker deployment problems using application logs, configuration checks, and Linux networking commands",
     ],
-    skills: ["Python", "Full Stack", "Web Development", "Projects"],
+    skills: [
+      "Python",
+      "REST APIs",
+      "Docker",
+      "Linux",
+      "TLS/SSL",
+      "HBOM",
+      "AI-BOM",
+      "Hugging Face",
+    ],
   },
   {
-    id: "corizo",
-    company: "Corizo EdTech",
-    role: "Cloud Computing Trainee / Intern",
+    id: "kodnest",
+    company: "KodNest Technologies Pvt. Ltd.",
+    role: "Python Full Stack Development Intern",
     type: "Internship",
-    focus: "Cloud Computing",
-    location: "Bangalore, India (Remote)",
-    duration: "Oct 2025 – Dec 2025",
-    period: "Oct 2025 – Dec 2025",
+    focus: "Full-Stack Development",
+    location: "Bengaluru, India",
+    duration: "Feb 2026 – May 2026",
+    period: "Feb 2026 – May 2026",
     description:
-      "Remote cloud program with hands-on AWS: EC2, S3, IAM, and an Amazon Lex chatbot for hotel room booking automation.",
+      "Built and shipped MealBuddy end to end using Python, Django, HTML, and CSS, with SQL-backed data models and REST-style views.",
     highlights: [
-      "Provisioned and managed AWS EC2 (Linux / web server workloads)",
-      "Configured S3 for cloud storage use cases",
-      "Implemented IAM users, groups, and RBAC-style permissions",
-      "Developed Amazon Lex chatbot for hotel room booking automation",
+      "Built and shipped MealBuddy, a full stack web application (Python, Django, HTML, CSS), covering user authentication, product browsing, and cart management end to end",
+      "Implemented SQL-backed data models and connected frontend-backend workflows via REST-style views, strengthening full request/response cycle understanding",
+      "Used AI-assisted development tools (GitHub Copilot, Cursor) within an Agile-style workflow to speed up debugging, code review, and iterative feature delivery",
     ],
-    skills: ["AWS", "EC2", "S3", "IAM", "Amazon Lex"],
+    skills: [
+      "Python",
+      "Django",
+      "SQL",
+      "HTML",
+      "CSS",
+      "REST APIs",
+      "GitHub Copilot",
+      "Cursor",
+    ],
   },
 ];
 
@@ -208,6 +224,7 @@ export const projects = [
     id: "hmer",
     category: "Machine Learning",
     featured: true,
+    period: "Apr 2025 – Nov 2025",
     title: "Handwritten Mathematical Expression Recognition (HMER)",
     summary:
       "Production-style ML pipeline that converts handwritten math images into structured LaTeX using deep learning.",
@@ -245,11 +262,12 @@ export const projects = [
     id: "meal-buddy",
     category: "Full-Stack Web",
     featured: false,
+    period: "Apr 2026 – May 2026",
     title: "Meal Buddy — Food Ordering Platform",
     summary:
       "Deployed full-stack food ordering web app with admin operations, cart/checkout, and Razorpay payments.",
     description:
-      "Engineered a Django-based food ordering platform with separate customer and admin experiences. Implemented relational data models, session-based flows, cart management, and Razorpay checkout. Deployed to production on Render with Gunicorn and static asset optimization.",
+      "Engineered a Django-based food ordering platform backed by MySQL, with separate customer and admin experiences. Built a responsive UI using Django templates, HTML, and CSS, with relational data models, session-based flows, cart management, order management, and Razorpay checkout. Deployed to production on Render with Gunicorn and static asset optimization.",
     impact: [
       "Live production deployment — recruiter-verifiable demo",
       "Real payment flow integration (Razorpay)",
@@ -258,7 +276,9 @@ export const projects = [
     techStack: [
       "Python",
       "Django",
-      "SQLite",
+      "MySQL",
+      "HTML",
+      "CSS",
       "Razorpay",
       "Gunicorn",
       "WhiteNoise",
@@ -314,6 +334,30 @@ export const projects = [
 
 export const certifications = [
   {
+    id: "hsbc-mern",
+    title: "MERN Full Stack with AI",
+    issuer: "HSBC / Yuva Unstoppable",
+    provider: "Full Stack & AI Program",
+    issueDate: "March 2026",
+    status: "completed",
+    logo: "hsbc",
+    description:
+      "Completed the MERN Full Stack with AI certification program covering full-stack web development with AI fundamentals.",
+    tags: ["MERN Stack", "Full Stack", "AI"],
+  },
+  {
+    id: "corizo-cloud",
+    title: "Cloud Computing Training",
+    issuer: "Corizo EdTech",
+    provider: "AWS Training Program",
+    issueDate: "October – December 2025",
+    status: "completed",
+    logo: "aws",
+    description:
+      "Trained on AWS EC2, S3, IAM, and Amazon Lex chatbot development.",
+    tags: ["AWS EC2", "S3", "IAM", "Amazon Lex"],
+  },
+  {
     id: "tcs-ion",
     title: "Career Edge – Young Professional",
     issuer: "TCS iON",
@@ -327,48 +371,23 @@ export const certifications = [
     tags: ["Communication", "IT Fundamentals", "AI Overview"],
   },
   {
-    id: "corizo-cloud",
-    title: "Cloud Computing Internship",
-    issuer: "Corizo EdTech",
-    provider: "AWS Training Program",
-    issueDate: "October – December 2025",
-    status: "completed",
-    logo: "aws",
-    description:
-      "Worked with AWS EC2, S3, IAM, and Amazon Lex chatbot development during internship training.",
-    tags: ["AWS EC2", "S3", "IAM", "Amazon Lex"],
-  },
-  {
     id: "udemy-web",
     title: "Web Development Course",
     issuer: "Udemy",
     provider: "Colt Steele",
-    issueDate: "In progress",
-    status: "in-progress",
+    issueDate: "Completed",
+    status: "completed",
     logo: "udemy",
     description:
-      "Currently learning full stack web development including frontend, backend, APIs, databases, and deployment.",
+      "Completed full stack web development coursework covering frontend, backend, APIs, databases, and deployment.",
     tags: ["React", "Node.js", "APIs", "Deployment"],
-  },
-  {
-    id: "conference-paper",
-    title: "International Conference Paper Presentation",
-    issuer: "International Conference",
-    provider: "Research & Academia",
-    issueDate: "December 2024",
-    status: "completed",
-    logo: "conference",
-    description:
-      "Presented a research paper on an Arduino-based hand gesture controlled vehicle in an international conference.",
-    tags: ["Research", "Embedded Systems", "Paper Presentation"],
   },
 ];
 
 export const achievements = [
-  "Solved 50+ SQL problems on LeetCode and continuosly solving DSA problems to strengthen fundamentals",
-  "Built and maintained multiple GitHub repositories (Python & web development)",
-  "International conference presentation — gesture-controlled vehicle (Dec 2024)",
-  "INCEPTRA 2025 poster presentation at BIT (Apr 2025)",
+  "Built and maintain multiple public GitHub repositories showcasing Python and full-stack web development projects",
+  "Presented a paper on an Arduino-based hand-gesture-controlled vehicle at an international conference (Dec 2024)",
+  "INCEPTRA 2025 poster presentation at Bangalore Institute of Technology (Apr 2025)",
 ];
 
 export const profiles = {
@@ -377,15 +396,15 @@ export const profiles = {
   linkedin: "https://www.linkedin.com/in/pavan-biradar-a69444262",
 };
 
-/** Recruiter-optimized nav order: proof → experience → skills */
+/** Matches rendered section order in App.jsx */
 export const navLinks = [
   { id: "home", label: "Home" },
+  { id: "about", label: "About" },
+  { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
-  { id: "skills", label: "Skills" },
-  { id: "about", label: "About" },
-  { id: "education", label: "Education" },
   { id: "certifications", label: "Certs" },
+  { id: "education", label: "Education" },
   { id: "contact", label: "Contact" },
 ];
 

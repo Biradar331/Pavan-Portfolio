@@ -24,8 +24,8 @@ export default function ExperienceTimelineItem({ job, index = 0, isLast = false 
         transition={{ duration: 0.25 }}
         className="experience-card group"
       >
-        <div className="flex flex-wrap items-start justify-between gap-3">
-          <div className="min-w-0 flex-1">
+        <div className="flex flex-col items-start gap-3 sm:flex-row sm:justify-between">
+          <div className="w-full min-w-0 sm:flex-1">
             <div className="flex flex-wrap items-center gap-2">
               <span className="experience-type-badge">{job.type}</span>
               <span className="experience-focus-badge">{job.focus}</span>
